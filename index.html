@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Selamat Ulang Tahun Novanda Parany ke - 25</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #003366;
+        font-family: "Poppins", sans-serif;
+        overflow: hidden;
+        color: #fff;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.08);
+        padding: 40px 60px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 0 25px rgba(0,0,0,0.3);
+        backdrop-filter: blur(8px);
+        position: relative;
+    }
+
+    .title {
+        font-size: 28px;
+        margin-bottom: 10px;
+        letter-spacing: 2px;
+        animation: glow 3s ease-in-out infinite;
+        text-transform: uppercase;
+    }
+
+    .name {
+        font-size: 36px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        animation: glow 3s ease-in-out infinite;
+    }
+
+    @keyframes glow {
+        0% { text-shadow: 0 0 10px #fff; }
+        50% { text-shadow: 0 0 25px #9cc9ff; }
+        100% { text-shadow: 0 0 10px #fff; }
+    }
+
+    .age {
+        font-size: 60px;
+        font-weight: 900;
+        margin-top: 10px;
+        animation: bounce 2.5s ease-in-out infinite;
+    }
+
+    @keyframes bounce {
+        0%,100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    .footer {
+        margin-top: 25px;
+        font-size: 18px;
+        opacity: 0.85;
+    }
+
+    /* Small Fireworks */
+    .firework {
+        position: absolute;
+        width: 8px;
+        height: 8px;
+        background: #fff;
+        border-radius: 50%;
+        animation: explode 1.4s ease-out infinite;
+        mix-blend-mode: screen;
+    }
+
+    @keyframes explode {
+        0% { transform: scale(0); opacity: 1; }
+        60% { transform: scale(3); opacity: 0.9; }
+        100% { transform: scale(0); opacity: 0; }
+    }
+
+    /* Big Firework */
+    .big-firework {
+        position: absolute;
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: #fff;
+        mix-blend-mode: screen;
+        animation: bigboom 1.6s ease-out infinite;
+    }
+
+    @keyframes bigboom {
+        0% { transform: translate(-50%, -50%) scale(0); opacity: 1; }
+        40% { transform: translate(-50%, -50%) scale(2.8); opacity: 0.9; }
+        70% { transform: translate(-50%, -50%) scale(1.4); opacity: 0.5; }
+        100% { transform: translate(-50%, -50%) scale(0); opacity: 0; }
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h2 class="title">SELAMAT ULANG TAHUN</h2>
+    <h1 class="name">NOVANDA PARANY</h1>
+    <div class="age">25</div>
+    <div class="footer">By : Al Amin Sabaar<br><br>Semoga panjang umur, Sehat selalu, 
+        Semoga jodohnya cepat datang <p><i>jangan lupa trakir yaa</i></p></div>
+</div>
+
+<div class="big-firework" style="left:50%; top:40%;"></div>
+
+<script>
+    function createFirework() {
+        const fw = document.createElement("div");
+        fw.classList.add("firework");
+        fw.style.left = Math.random() * window.innerWidth + "px";
+        fw.style.top = Math.random() * window.innerHeight + "px";
+        document.body.appendChild(fw);
+        setTimeout(() => fw.remove(), 1200);
+    }
+    setInterval(createFirework, 300);
+</script>
+
+</body>
+</html>a
